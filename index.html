@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weather Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="background-overlay"></div>
+
+<div class="container">
+
+<!-- HEADER -->
+
+<header>
+
+<div class="logo">
+
+<i class="fa-solid fa-cloud-sun"></i>
+
+<h1>Weather Dashboard</h1>
+
+</div>
+
+<button id="themeBtn">
+
+<i class="fa-solid fa-moon"></i>
+
+</button>
+
+</header>
+
+<!-- SEARCH -->
+
+<section class="search-box">
+
+<input
+type="text"
+id="cityInput"
+placeholder="Search any city...">
+
+<button id="searchBtn">
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+</button>
+
+<button id="locationBtn">
+
+<i class="fa-solid fa-location-crosshairs"></i>
+
+</button>
+
+</section>
+
+<!-- LOADING -->
+
+<div id="loading" class="loading hidden">
+
+<div class="loader"></div>
+
+<p>Fetching Weather...</p>
+
+</div>
+
+<!-- ERROR -->
+
+<div id="error" class="error hidden">
+
+City not found.
+
+</div>
+
+<!-- WEATHER -->
+
+<section id="weatherSection" class="weather hidden">
+
+<div class="top">
+
+<div>
+
+<h2 id="cityName">Colombo</h2>
+
+<p id="dateTime">
+
+Friday, 5:30 PM
+
+</p>
+
+</div>
+
+<div class="favorite">
+
+<button id="favoriteBtn">
+
+<i class="fa-regular fa-heart"></i>
+
+</button>
+
+</div>
+
+</div>
+
+<div class="weather-main">
+
+<img
+id="weatherIcon"
+src=""
+alt="weather">
+
+<div>
+
+<h1 id="temperature">
+
+30°C
+
+</h1>
+
+<p id="description">
+
+Clear Sky
+
+</p>
+
+<button id="unitToggle">
+
+Switch to °F
+
+</button>
+
+</div>
+
+</div>
+
+<div class="stats">
+
+<div class="card">
+
+<i class="fa-solid fa-droplet"></i>
+
+<h3>Humidity</h3>
+
+<p id="humidity">0%</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-wind"></i>
+
+<h3>Wind</h3>
+
+<p id="wind">0 km/h</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-eye"></i>
+
+<h3>Visibility</h3>
+
+<p id="visibility">0 km</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-temperature-half"></i>
+
+<h3>Feels Like</h3>
+
+<p id="feelsLike">0°C</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- SUN -->
+
+<section id="sunSection" class="sun hidden">
+
+<div class="sunCard">
+
+☀️
+
+<h3>Sunrise</h3>
+
+<p id="sunrise">--</p>
+
+</div>
+
+<div class="sunCard">
+
+🌇
+
+<h3>Sunset</h3>
+
+<p id="sunset">--</p>
+
+</div>
+
+</section>
+
+<!-- FORECAST -->
+
+<section id="forecastSection" class="forecast hidden">
+
+<h2>
+
+5 Day Forecast
+
+</h2>
+
+<div id="forecastCards">
+
+</div>
+
+</section>
+
+<!-- FAVORITES -->
+
+<section>
+
+<div class="title">
+
+<h2>
+
+❤️ Favorite Cities
+
+</h2>
+
+<button id="clearFavorites">
+
+Clear
+
+</button>
+
+</div>
+
+<div id="favorites">
+
+</div>
+
+</section>
+
+<!-- RECENT -->
+
+<section>
+
+<div class="title">
+
+<h2>
+
+🕒 Recent Searches
+
+</h2>
+
+<button id="clearRecent">
+
+Clear
+
+</button>
+
+</div>
+
+<div id="recent">
+
+</div>
+
+</section>
+
+</div>
+
+<footer>
+
+Made with ❤️ using HTML • CSS • JavaScript
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
